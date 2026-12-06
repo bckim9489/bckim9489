@@ -1,5 +1,1 @@
-<div align=center><h1>It all comes down to one thing 🐳</h1></div>
-
-<div align="center"> 
-AI has abstracted away code.
-</div>
+<div align=center><h1>AI has abstracted away code.</h1></div>
